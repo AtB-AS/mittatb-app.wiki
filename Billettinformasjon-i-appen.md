@@ -30,6 +30,6 @@ Ved avinstallering av appen når du ikke er logget inn vil også billettene fjer
 
 **Billettrefusjon**
 
-Se [se betingelser for refusjon](https://www.atb.no/billettrefusjon/).
+Se [betingelser for refusjon](https://www.atb.no/billettrefusjon/).
 
 ## Engelsk
