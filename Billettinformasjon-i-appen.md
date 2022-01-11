@@ -1,6 +1,6 @@
 Denne siden dokumenterer innhold og ordlyd i siden for billettinformasjon
 
-## Norsk
+## ## Norsk
 # Billettkjøp
 
 I dag kan du kjøpe enkeltbillett til buss og trikk, men på sikt vil du finne alle billetter i appen.
