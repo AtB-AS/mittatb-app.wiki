@@ -69,7 +69,7 @@ Våre til enhver tid gjeldende [transportvedtekter](https://www.atb.no/transport
 
 # Engelsk
 
-# Ticketing
+## Ticketing
 
 Today you can purchase single tickets for bus and tram, and eventually you will find all tickets in the app.
 
@@ -100,15 +100,15 @@ If you uninstall the app, the tickets will be removed. We recommend that you do 
 
 See [terms for ticket refund](https://www.atb.no/en/ticket-refund/).
 
-# Terms
+## Terms
 
 As a passenger you are responsible to:
-	have sufficient internet connection while buying tickets and travel passes to ensure that the transactions can be fully completed. Mobile data must be enabled in case of inspection, so that the ticket and the reference code can be presented upon request.
-	have a valid ticket upon boarding
-	ensure the mobile phone works properly, the screen is readable and the battery has enough power to present a valid ticket during the whole trip. If you cannot provide a valid ticket upon inspection, you will be considered as travelling without a ticket.
+* have sufficient internet connection while buying tickets and travel passes to ensure that the transactions can be fully completed. Mobile data must be enabled in case of inspection, so that the ticket and the reference code can be presented upon request.
+* have a valid ticket upon boarding
+* ensure the mobile phone works properly, the screen is readable and the battery has enough power to present a valid ticket during the whole trip. If you cannot provide a valid ticket upon inspection, you will be considered as travelling without a ticket.
 AtB’s transport regulations and fare and discount guidelines apply at all times during your trip.
 
-# Payment
+## Payment
 
 **Vipps** - All transactions performed with Vipps are processed by Vipps. If you have selected Vipps as your default payment method, the Vipps app will open when you pay. You are then asked to sign in to Vipps in the usual way. The AtB app will request access to Vipps, which you must answer yes to. Vipps will use your chosen payment method, account or card selected in the Vipps app. Information about your account, your cards or other personal information is not stored in the AtB app or at AtB.
 
