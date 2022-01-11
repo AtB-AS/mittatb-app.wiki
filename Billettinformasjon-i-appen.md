@@ -1,7 +1,7 @@
 Denne siden dokumenterer innhold og ordlyd i siden for billettinformasjon
 
 # Norsk
-# Billettkjøp
+## Billettkjøp
 
 I dag kan du kjøpe enkeltbillett til buss og trikk, men på sikt vil du finne alle billetter i appen.
 
@@ -32,7 +32,7 @@ Ved avinstallering av appen når du ikke er logget inn vil også billettene fjer
 
 Se [betingelser for refusjon](https://www.atb.no/billettrefusjon/).
 
-# Betaling
+## Betaling
 
 **Vipps**
 
