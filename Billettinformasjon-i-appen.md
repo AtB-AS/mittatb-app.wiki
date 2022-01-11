@@ -32,4 +32,18 @@ Ved avinstallering av appen når du ikke er logget inn vil også billettene fjer
 
 Se [betingelser for refusjon](https://www.atb.no/billettrefusjon/).
 
+# Betaling
+
+**Vipps**
+
+Alle transaksjoner utført med Vipps blir behandlet av Vipps. Har du valgt Vipps som standard betalingsmåte, vil Vipps-appen åpne seg når du skal betale. Du blir så bedt om å logge på Vipps på vanlig måte. Appen AtB vil be om tilgang til Vipps, dette må du svare ja på. Vipps vil benytte din valgte betalingsmetode, konto eller kort valgt i Vipps appen. Informasjon om din konto, dine kort eller andre personopplysninger blir ikke lagret i appen AtB eller hos AtB.
+
+**Betalingskort**
+
+Alle transaksjoner utført med betalingskort blir behandlet av Nets. Velger du å betale med betalingskort vil du bli videresendt til Nets for betaling, og prisen på billetten du velger belastes ditt betalingskort (VISA/Mastercard).
+
+**Det vil komme flere betalingsmåter**
+
+
+
 ## Engelsk
