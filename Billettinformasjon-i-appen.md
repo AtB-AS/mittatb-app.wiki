@@ -44,6 +44,29 @@ Alle transaksjoner utført med betalingskort blir behandlet av Nets. Velger du �
 
 **Det vil komme flere betalingsmåter**
 
+## Betingelser
+
+Det er passasjerens ansvar:
+* å ha tilstrekkelig nettdekning under kjøpsprosessen slik at kjøpet gjennomføres i sin helhet. Datatrafikk må være påslått i en kontrollsituasjon, slik at billetten og kontrollkode kan fremvises på forespørsel.
+* å ha gyldig billett for reisen ved ombordstigning.
+* at mobiletelefonen fungerer normalt, skjermen er leselig og har nok batterikapasitet så lenge reisen varer slik at gyldig billett kan fremvises. Dersom du ikke kan fremvise billett, vil det anses som å reise uten gyldig billett.
+
+## Billettkontroll
+
+Ved billettkontroll, åpne appen din og velg hovedmenyen «Billetter» nederst i appen. Velg fanen «Aktive». Her finner du din gyldige billett. Velg «Vis detaljer/kontroll».  Du får nå opp informasjon om billetten og en QR-kode. Vis denne QR-koden til kontrollør som vil scanne denne med eget utstyr for å kontrollere om billetten er gyldig.
+
+Husk at når du reiser med rabattert billett må du kunne vise gyldig bevis som bekrefter din rett til rabatt.
+Uten gyldig billett må du ved billettkontroll betale gebyr etter følgende satser:
+
+* Voksne: 1150 kroner eller 950 kroner ved betaling på stedet.
+* Mindreårige som er fylt 15 år: 900 kroner uansett oppgjørsform.
+* Misbruk eller forfalsking av billett: 2000 kroner, og billetten blir inndratt. Dersom du forfalsker en billett, vil du også bli politianmeldt.
+
+Manglende rabattbevis: Tilleggsavgift på grunn av manglende rabattbevis under billettkontroll kan reduseres til kr 150,- dersom gyldig rabattbevis, ID og gebyr fremvises innen sju (7) dager hos AtB kundesenter.
+
+Våre til enhver tid gjeldende [transportvedtekter](https://www.atb.no/transportvedtekter/) og [takstregler](https://www.atb.no/takstregler/)gjelder på hele reisen.
+
+
 
 
 # Engelsk
