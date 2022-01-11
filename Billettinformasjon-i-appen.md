@@ -46,4 +46,4 @@ Alle transaksjoner utfÃ¸rt med betalingskort blir behandlet av Nets. Velger du Ã
 
 
 
-## Engelsk
+# Engelsk
