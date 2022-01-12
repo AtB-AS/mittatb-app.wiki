@@ -96,17 +96,9 @@ To bring a bike, buy a child ticket.
 
 If you uninstall the app, the tickets will be removed. We recommend that you do not uninstall once you have purchased tickets. If you uninstall, you will not be able to present a valid ticket.
 
-## Ticket refund
+**Ticket refund**
 
 See [terms for ticket refund](https://www.atb.no/en/ticket-refund/).
-
-## Terms
-
-As a passenger you are responsible to:
-* have sufficient internet connection while buying tickets and travel passes to ensure that the transactions can be fully completed. Mobile data must be enabled in case of inspection, so that the ticket and the reference code can be presented upon request.
-* have a valid ticket upon boarding
-* ensure the mobile phone works properly, the screen is readable and the battery has enough power to present a valid ticket during the whole trip. If you cannot provide a valid ticket upon inspection, you will be considered as travelling without a ticket.
-AtB’s transport regulations and fare and discount guidelines apply at all times during your trip.
 
 ## Payment
 
@@ -116,7 +108,7 @@ AtB’s transport regulations and fare and discount guidelines apply at all time
 
 **More methods of payment will be available**
 
-# Terms
+## Terms
 
 As a passenger you are responsible to:
 
@@ -126,7 +118,7 @@ As a passenger you are responsible to:
 
 AtB’s [transport regulations](https://www.atb.no/en/transport-regulations/) and [fare and discount guidelines](https://www.atb.no/en/fare-and-discount-guidelines/) apply at all times during your trip.
 
-# Ticket inspection
+## Ticket inspection
 
 During ticket inspections, open your app and select the main menu "Tickets" at the bottom of the app. Select the "Valid" tab. Here you will find your valid ticket. Select "Show details / inspection". You will now receive information about the ticket and a QR code. Show this QR code to the ticket inspector who will scan it with his own equipment to check if the ticket is valid.
 
