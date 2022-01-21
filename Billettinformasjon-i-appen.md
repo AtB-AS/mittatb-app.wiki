@@ -22,7 +22,7 @@ Ta kontakt med sjåføren om du har behov for en overgangsbillett.
 
 
 | Antall soner du reiser i | 1 | 2 | 3 | 4 |
-| --- | --- |
+| --- | --- |--- |--- |--- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
 
