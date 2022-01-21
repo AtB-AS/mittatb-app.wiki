@@ -24,7 +24,7 @@ Ta kontakt med sjåføren om du har behov for en overgangsbillett.
 | Antall soner du reiser i | 1 | 2 | 3 | 4 |
 | --- | --- |--- |--- |--- |
 | Voksen | List all new or modified files |
-| Barn/Honnør/Militær/Sykkel | Show file differences that haven't been staged |
+| Barn/Honnør/Militær/Sykkel | 40 | 80 | 120 | 160 |
 
 |Antall soner du reiser i	|       1	| 2	| 3	| 4|
 | --- | --- |
