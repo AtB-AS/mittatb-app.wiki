@@ -23,9 +23,9 @@ Ta kontakt med sjåføren om du har behov for en overgangsbillett.
 
 | Antall soner du reiser i | 1 | 2 | 3 | 4 |
 | --- | --- |--- |--- |--- |
-| Voksen |  40 | 80 | 120 | 160 |
-| Barn/Honnør/Militær/Sykkel | 20| 40| 60| 80|
-|Student  | 40 | 80 | 60| 80|
+| Voksen |  42 | 84 | 126 | 168 |
+| Barn/Honnør/Militær/Sykkel | 21| 42| 63| 84|
+|Student  | 42 | 84 | 84| 84|
 
 For å reise med sykkel kjøper du en barnebillett
 
@@ -93,9 +93,9 @@ Please contact the driver if you need a transfer ticket.
 
 | Number of zones traveled in | 1 | 2 | 3 | 4 |
 | --- | --- |--- |--- |--- |
-| Adult|  40 | 80 | 120 | 160 |
-| Child / Senior / Army / Bike | 20| 40| 60| 80|
-|Student| 40 | 80 | 60| 80|
+| Adult|  42 | 84 | 126 | 168 |
+| Child / Senior / Army / Bike | 21| 42| 63| 84|
+|Student| 42 | 84 | 84| 84|
 
 To bring a bike, buy a child ticket.
 
