@@ -29,13 +29,6 @@ Ta kontakt med sjåføren om du har behov for en overgangsbillett.
 
 For å reise med sykkel kjøper du en barnebillett
 
-|Antall soner du reiser i	|       1	| 2	| 3	| 4|
-| --- | --- |
-Voksen	                              40	80	120	160
-Barn / Honnør / Militær / Sykkel      20	40	60	80
-Student	                              40	80	80	80
-For å reise med sykkel kjøper du en barnebillett.
-
 Ved avinstallering av appen når du ikke er logget inn vil også billettene fjernes. Vi advarer derfor mot avinstallering når du har kjøpt billetter. Da vil du ikke kunne framvise gyldig billett.
 
 **Billettrefusjon**
@@ -98,10 +91,12 @@ Please contact the driver if you need a transfer ticket.
 
 **Prices for single ticket bus and tram**
 
-Number of zones traveled in	       1	2	3	4
-Adult	                              40	80	120	160
-Child / Senior / Army / Bike          20	40	60	80
-Student	                              40	80	80	80
+| Number of zones traveled in | 1 | 2 | 3 | 4 |
+| --- | --- |--- |--- |--- |
+| Adult|  40 | 80 | 120 | 160 |
+| Child / Senior / Army / Bike | 20| 40| 60| 80|
+|Student| 40 | 80 | 60| 80|
+
 To bring a bike, buy a child ticket.
 
 If you uninstall the app, the tickets will be removed. We recommend that you do not uninstall once you have purchased tickets. If you uninstall, you will not be able to present a valid ticket.
