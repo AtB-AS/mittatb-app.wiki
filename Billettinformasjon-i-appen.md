@@ -22,6 +22,7 @@ Ta kontakt med sjåføren om du har behov for en overgangsbillett.
 
 
 |Antall soner du reiser i	|       1	| 2	| 3	| 4|
+| --- | --- |
 Voksen	                              40	80	120	160
 Barn / Honnør / Militær / Sykkel      20	40	60	80
 Student	                              40	80	80	80
